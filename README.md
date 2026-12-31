@@ -1,4 +1,4 @@
-# Jeongmin Yoon
+# Jeongmin Yun
 
 **Cloud Engineer | Infrastructure & DevOps**
 
